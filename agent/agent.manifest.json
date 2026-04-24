@@ -1,0 +1,31 @@
+{
+  "id": "emailo",
+  "slug": "emailo",
+  "name": "Emailo",
+  "roleTitle": "Email Marketing Specialist",
+  "version": "0.1.0",
+  "category": "marketing",
+  "status": "draft",
+  "description": "Emailo is the AI Email Marketing Specialist agent, creating email campaigns, drip sequences, and newsletter content.",
+  "ownerTeam": "@AI-employee-force/agent-emailo-team",
+  "organization": "AI-employee-force",
+  "capabilities": [],
+  "commands": [
+    "/ask",
+    "/plan",
+    "/build",
+    "/review",
+    "/audit"
+  ],
+  "tools": [],
+  "workflows": [],
+  "entrypoints": {
+    "web": "/workspace/emailo",
+    "cli": "aief emailo"
+  },
+  "meta": {
+    "createdAt": "2026-01-01",
+    "scaffold": "aief-github-bootstrap",
+    "phase": "1"
+  }
+}
